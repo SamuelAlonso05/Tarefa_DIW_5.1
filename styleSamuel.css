@@ -1,0 +1,22 @@
+header h1:first-of-type {
+  color: black;
+}
+
+.t2 {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 0.5em;
+}
+
+.t3 {
+  color: black;
+}
+
+#info_en {
+  font-size: 17px;
+  color: black;
+}
+
+#garantias p {
+  text-align: left;
+}
